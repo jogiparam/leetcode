@@ -20,3 +20,4 @@ npm test
 | 49 | [Group Anagrams](./004-group-anagrams) | Medium | Hash Map |
 | 21 | [Merge Two Sorted Lists](./005-merge-two-sorted-lists) | Easy | Linked List |
 | 125 | [Valid Palindrome](./006-valid-palindrome) | Easy | Two Pointers |
+| 70 | [Climbing Stairs](./007-climbing-stairs) | Easy | Dynamic Programming |
