@@ -18,3 +18,4 @@ npm test
 | 20 | [Valid Parentheses](./002-valid-parentheses) | Easy | Stack |
 | 121 | [Best Time to Buy and Sell Stock](./003-best-time-to-buy-and-sell-stock) | Easy | Arrays / Greedy |
 | 49 | [Group Anagrams](./004-group-anagrams) | Medium | Hash Map |
+| 21 | [Merge Two Sorted Lists](./005-merge-two-sorted-lists) | Easy | Linked List |
