@@ -21,3 +21,4 @@ npm test
 | 21 | [Merge Two Sorted Lists](./005-merge-two-sorted-lists) | Easy | Linked List |
 | 125 | [Valid Palindrome](./006-valid-palindrome) | Easy | Two Pointers |
 | 70 | [Climbing Stairs](./007-climbing-stairs) | Easy | Dynamic Programming |
+| 53 | [Maximum Subarray](./008-maximum-subarray) | Medium | Dynamic Programming / Kadane's |
