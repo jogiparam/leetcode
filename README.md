@@ -26,3 +26,4 @@ npm test
 | 217 | [Contains Duplicate](./010-contains-duplicate) | Easy | Hash Map |
 | 206 | [Reverse Linked List](./011-reverse-linked-list) | Easy | Linked List |
 | 15 | [3Sum](./012-three-sum) | Medium | Two Pointers / Sorting |
+| 104 | [Maximum Depth of Binary Tree](./013-maximum-depth-of-binary-tree) | Easy | Trees / DFS |
