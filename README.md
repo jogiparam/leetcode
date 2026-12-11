@@ -22,3 +22,7 @@ npm test
 | 125 | [Valid Palindrome](./006-valid-palindrome) | Easy | Two Pointers |
 | 70 | [Climbing Stairs](./007-climbing-stairs) | Easy | Dynamic Programming |
 | 53 | [Maximum Subarray](./008-maximum-subarray) | Medium | Dynamic Programming / Kadane's |
+| 242 | [Valid Anagram](./009-valid-anagram) | Easy | Hash Map |
+| 217 | [Contains Duplicate](./010-contains-duplicate) | Easy | Hash Map |
+| 206 | [Reverse Linked List](./011-reverse-linked-list) | Easy | Linked List |
+| 15 | [3Sum](./012-three-sum) | Medium | Two Pointers / Sorting |
