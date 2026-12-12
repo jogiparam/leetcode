@@ -33,3 +33,4 @@ npm test
 | 704 | [Binary Search](./017-binary-search) | Easy | Binary Search |
 | 3 | [Longest Substring Without Repeating Characters](./018-longest-substring-without-repeating-characters) | Medium | Sliding Window |
 | 238 | [Product of Array Except Self](./019-product-of-array-except-self) | Medium | Prefix / Suffix Products |
+| 347 | [Top K Frequent Elements](./020-top-k-frequent-elements) | Medium | Hash Map / Bucket Sort |
