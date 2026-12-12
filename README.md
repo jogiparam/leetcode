@@ -30,3 +30,4 @@ npm test
 | 141 | [Linked List Cycle](./014-linked-list-cycle) | Easy | Linked List / Two Pointers |
 | 167 | [Two Sum II - Input Array Is Sorted](./015-two-sum-ii) | Medium | Two Pointers |
 | 226 | [Invert Binary Tree](./016-invert-binary-tree) | Easy | Trees / DFS |
+| 704 | [Binary Search](./017-binary-search) | Easy | Binary Search |
