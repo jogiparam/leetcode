@@ -31,3 +31,4 @@ npm test
 | 167 | [Two Sum II - Input Array Is Sorted](./015-two-sum-ii) | Medium | Two Pointers |
 | 226 | [Invert Binary Tree](./016-invert-binary-tree) | Easy | Trees / DFS |
 | 704 | [Binary Search](./017-binary-search) | Easy | Binary Search |
+| 3 | [Longest Substring Without Repeating Characters](./018-longest-substring-without-repeating-characters) | Medium | Sliding Window |
