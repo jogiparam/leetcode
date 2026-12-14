@@ -39,3 +39,4 @@ npm test
 | 102 | [Binary Tree Level Order Traversal](./023-binary-tree-level-order-traversal) | Medium | Trees / BFS |
 | 33 | [Search in Rotated Sorted Array](./024-search-in-rotated-sorted-array) | Medium | Binary Search |
 | 56 | [Merge Intervals](./025-merge-intervals) | Medium | Intervals / Sorting |
+| 98 | [Validate Binary Search Tree](./026-validate-binary-search-tree) | Medium | Trees / DFS |
