@@ -38,3 +38,4 @@ npm test
 | 200 | [Number of Islands](./022-number-of-islands) | Medium | Grid / DFS |
 | 102 | [Binary Tree Level Order Traversal](./023-binary-tree-level-order-traversal) | Medium | Trees / BFS |
 | 33 | [Search in Rotated Sorted Array](./024-search-in-rotated-sorted-array) | Medium | Binary Search |
+| 56 | [Merge Intervals](./025-merge-intervals) | Medium | Intervals / Sorting |
