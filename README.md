@@ -41,3 +41,4 @@ npm test
 | 56 | [Merge Intervals](./025-merge-intervals) | Medium | Intervals / Sorting |
 | 98 | [Validate Binary Search Tree](./026-validate-binary-search-tree) | Medium | Trees / DFS |
 | 322 | [Coin Change](./027-coin-change) | Medium | Dynamic Programming |
+| 739 | [Daily Temperatures](./028-daily-temperatures) | Medium | Monotonic Stack |
