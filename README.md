@@ -42,3 +42,4 @@ npm test
 | 98 | [Validate Binary Search Tree](./026-validate-binary-search-tree) | Medium | Trees / DFS |
 | 322 | [Coin Change](./027-coin-change) | Medium | Dynamic Programming |
 | 739 | [Daily Temperatures](./028-daily-temperatures) | Medium | Monotonic Stack |
+| 155 | [Min Stack](./029-min-stack) | Medium | Stack / Design |
