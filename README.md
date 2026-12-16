@@ -45,3 +45,4 @@ npm test
 | 155 | [Min Stack](./029-min-stack) | Medium | Stack / Design |
 | 46 | [Permutations](./030-permutations) | Medium | Backtracking |
 | 136 | [Single Number](./031-single-number) | Easy | Bit Manipulation |
+| 78 | [Subsets](./032-subsets) | Medium | Backtracking |
