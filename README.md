@@ -48,3 +48,4 @@ npm test
 | 78 | [Subsets](./032-subsets) | Medium | Backtracking |
 | 209 | [Minimum Size Subarray Sum](./033-minimum-size-subarray-sum) | Medium | Sliding Window |
 | 695 | [Max Area of Island](./034-max-area-of-island) | Medium | Grid / DFS |
+| 88 | [Merge Sorted Array](./035-merge-sorted-array) | Easy | Two Pointers |
