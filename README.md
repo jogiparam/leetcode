@@ -50,3 +50,4 @@ npm test
 | 695 | [Max Area of Island](./034-max-area-of-island) | Medium | Grid / DFS |
 | 88 | [Merge Sorted Array](./035-merge-sorted-array) | Easy | Two Pointers |
 | 128 | [Longest Consecutive Sequence](./036-longest-consecutive-sequence) | Medium | Hash Set |
+| 424 | [Longest Repeating Character Replacement](./037-longest-repeating-character-replacement) | Medium | Sliding Window |
