@@ -55,3 +55,4 @@ npm test
 | 543 | [Diameter of Binary Tree](./039-diameter-of-binary-tree) | Easy | Trees / DFS |
 | 876 | [Middle of the Linked List](./040-middle-of-the-linked-list) | Easy | Linked List / Two Pointers |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](./041-lowest-common-ancestor-of-a-bst) | Medium | Trees / BST |
+| 19 | [Remove Nth Node From End of List](./042-remove-nth-node-from-end-of-list) | Medium | Linked List / Two Pointers |
