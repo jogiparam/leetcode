@@ -54,3 +54,4 @@ npm test
 | 283 | [Move Zeroes](./038-move-zeroes) | Easy | Two Pointers |
 | 543 | [Diameter of Binary Tree](./039-diameter-of-binary-tree) | Easy | Trees / DFS |
 | 876 | [Middle of the Linked List](./040-middle-of-the-linked-list) | Easy | Linked List / Two Pointers |
+| 235 | [Lowest Common Ancestor of a Binary Search Tree](./041-lowest-common-ancestor-of-a-bst) | Medium | Trees / BST |
