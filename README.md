@@ -52,3 +52,4 @@ npm test
 | 128 | [Longest Consecutive Sequence](./036-longest-consecutive-sequence) | Medium | Hash Set |
 | 424 | [Longest Repeating Character Replacement](./037-longest-repeating-character-replacement) | Medium | Sliding Window |
 | 283 | [Move Zeroes](./038-move-zeroes) | Easy | Two Pointers |
+| 543 | [Diameter of Binary Tree](./039-diameter-of-binary-tree) | Easy | Trees / DFS |
