@@ -57,3 +57,4 @@ npm test
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](./041-lowest-common-ancestor-of-a-bst) | Medium | Trees / BST |
 | 19 | [Remove Nth Node From End of List](./042-remove-nth-node-from-end-of-list) | Medium | Linked List / Two Pointers |
 | 35 | [Search Insert Position](./043-search-insert-position) | Easy | Binary Search |
+| 150 | [Evaluate Reverse Polish Notation](./044-evaluate-reverse-polish-notation) | Medium | Stack |
