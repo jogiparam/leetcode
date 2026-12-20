@@ -59,3 +59,4 @@ npm test
 | 35 | [Search Insert Position](./043-search-insert-position) | Easy | Binary Search |
 | 150 | [Evaluate Reverse Polish Notation](./044-evaluate-reverse-polish-notation) | Medium | Stack |
 | 169 | [Majority Element](./045-majority-element) | Easy | Boyer-Moore Voting |
+| 344 | [Reverse String](./046-reverse-string) | Easy | Two Pointers |
