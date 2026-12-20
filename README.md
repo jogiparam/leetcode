@@ -58,3 +58,4 @@ npm test
 | 19 | [Remove Nth Node From End of List](./042-remove-nth-node-from-end-of-list) | Medium | Linked List / Two Pointers |
 | 35 | [Search Insert Position](./043-search-insert-position) | Easy | Binary Search |
 | 150 | [Evaluate Reverse Polish Notation](./044-evaluate-reverse-polish-notation) | Medium | Stack |
+| 169 | [Majority Element](./045-majority-element) | Easy | Boyer-Moore Voting |
