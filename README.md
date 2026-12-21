@@ -62,3 +62,4 @@ npm test
 | 344 | [Reverse String](./046-reverse-string) | Easy | Two Pointers |
 | 39 | [Combination Sum](./047-combination-sum) | Medium | Backtracking |
 | 94 | [Binary Tree Inorder Traversal](./048-binary-tree-inorder-traversal) | Easy | Trees / DFS |
+| 198 | [House Robber](./049-house-robber) | Medium | Dynamic Programming |
