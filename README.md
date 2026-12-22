@@ -65,3 +65,4 @@ npm test
 | 198 | [House Robber](./049-house-robber) | Medium | Dynamic Programming |
 | 5 | [Longest Palindromic Substring](./050-longest-palindromic-substring) | Medium | Expand Around Center |
 | 62 | [Unique Paths](./051-unique-paths) | Medium | Dynamic Programming |
+| 387 | [First Unique Character in a String](./052-first-unique-character-in-a-string) | Easy | Hash Map |
