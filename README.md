@@ -68,3 +68,4 @@ npm test
 | 387 | [First Unique Character in a String](./052-first-unique-character-in-a-string) | Easy | Hash Map |
 | 977 | [Squares of a Sorted Array](./053-squares-of-a-sorted-array) | Easy | Two Pointers |
 | 153 | [Find Minimum in Rotated Sorted Array](./054-find-minimum-in-rotated-sorted-array) | Medium | Binary Search |
+| 746 | [Min Cost Climbing Stairs](./055-min-cost-climbing-stairs) | Easy | Dynamic Programming |
