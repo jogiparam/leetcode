@@ -70,3 +70,4 @@ npm test
 | 153 | [Find Minimum in Rotated Sorted Array](./054-find-minimum-in-rotated-sorted-array) | Medium | Binary Search |
 | 746 | [Min Cost Climbing Stairs](./055-min-cost-climbing-stairs) | Easy | Dynamic Programming |
 | 392 | [Is Subsequence](./056-is-subsequence) | Easy | Two Pointers |
+| 268 | [Missing Number](./057-missing-number) | Easy | Bit Manipulation |
