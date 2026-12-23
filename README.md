@@ -66,3 +66,4 @@ npm test
 | 5 | [Longest Palindromic Substring](./050-longest-palindromic-substring) | Medium | Expand Around Center |
 | 62 | [Unique Paths](./051-unique-paths) | Medium | Dynamic Programming |
 | 387 | [First Unique Character in a String](./052-first-unique-character-in-a-string) | Easy | Hash Map |
+| 977 | [Squares of a Sorted Array](./053-squares-of-a-sorted-array) | Easy | Two Pointers |
