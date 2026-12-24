@@ -71,3 +71,4 @@ npm test
 | 746 | [Min Cost Climbing Stairs](./055-min-cost-climbing-stairs) | Easy | Dynamic Programming |
 | 392 | [Is Subsequence](./056-is-subsequence) | Easy | Two Pointers |
 | 268 | [Missing Number](./057-missing-number) | Easy | Bit Manipulation |
+| 55 | [Jump Game](./058-jump-game) | Medium | Greedy |
