@@ -72,3 +72,4 @@ npm test
 | 392 | [Is Subsequence](./056-is-subsequence) | Easy | Two Pointers |
 | 268 | [Missing Number](./057-missing-number) | Easy | Bit Manipulation |
 | 55 | [Jump Game](./058-jump-game) | Medium | Greedy |
+| 100 | [Same Tree](./059-same-tree) | Easy | Trees / DFS |
