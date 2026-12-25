@@ -76,3 +76,4 @@ npm test
 | 26 | [Remove Duplicates from Sorted Array](./060-remove-duplicates-from-sorted-array) | Easy | Two Pointers |
 | 36 | [Valid Sudoku](./061-valid-sudoku) | Medium | Hash Set |
 | 22 | [Generate Parentheses](./062-generate-parentheses) | Medium | Backtracking |
+| 199 | [Binary Tree Right Side View](./063-binary-tree-right-side-view) | Medium | Trees / BFS |
