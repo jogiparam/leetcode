@@ -74,3 +74,4 @@ npm test
 | 55 | [Jump Game](./058-jump-game) | Medium | Greedy |
 | 100 | [Same Tree](./059-same-tree) | Easy | Trees / DFS |
 | 26 | [Remove Duplicates from Sorted Array](./060-remove-duplicates-from-sorted-array) | Easy | Two Pointers |
+| 36 | [Valid Sudoku](./061-valid-sudoku) | Medium | Hash Set |
