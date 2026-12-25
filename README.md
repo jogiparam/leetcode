@@ -75,3 +75,4 @@ npm test
 | 100 | [Same Tree](./059-same-tree) | Easy | Trees / DFS |
 | 26 | [Remove Duplicates from Sorted Array](./060-remove-duplicates-from-sorted-array) | Easy | Two Pointers |
 | 36 | [Valid Sudoku](./061-valid-sudoku) | Medium | Hash Set |
+| 22 | [Generate Parentheses](./062-generate-parentheses) | Medium | Backtracking |
