@@ -78,3 +78,4 @@ npm test
 | 22 | [Generate Parentheses](./062-generate-parentheses) | Medium | Backtracking |
 | 199 | [Binary Tree Right Side View](./063-binary-tree-right-side-view) | Medium | Trees / BFS |
 | 54 | [Spiral Matrix](./064-spiral-matrix) | Medium | Matrix / Simulation |
+| 230 | [Kth Smallest Element in a BST](./065-kth-smallest-element-in-a-bst) | Medium | Trees / Inorder Traversal |
