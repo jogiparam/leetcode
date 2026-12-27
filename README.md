@@ -83,3 +83,4 @@ npm test
 | 57 | [Insert Interval](./067-insert-interval) | Medium | Intervals |
 | 189 | [Rotate Array](./068-rotate-array) | Medium | Arrays / Reversal |
 | 409 | [Longest Palindrome](./069-longest-palindrome) | Easy | Hash Map |
+| 110 | [Balanced Binary Tree](./070-balanced-binary-tree) | Easy | Trees / DFS |
