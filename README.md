@@ -84,3 +84,4 @@ npm test
 | 189 | [Rotate Array](./068-rotate-array) | Medium | Arrays / Reversal |
 | 409 | [Longest Palindrome](./069-longest-palindrome) | Easy | Hash Map |
 | 110 | [Balanced Binary Tree](./070-balanced-binary-tree) | Easy | Trees / DFS |
+| 27 | [Remove Element](./071-remove-element) | Easy | Two Pointers |
