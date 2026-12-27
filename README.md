@@ -81,3 +81,4 @@ npm test
 | 230 | [Kth Smallest Element in a BST](./065-kth-smallest-element-in-a-bst) | Medium | Trees / Inorder Traversal |
 | 287 | [Find the Duplicate Number](./066-find-the-duplicate-number) | Medium | Floyd Cycle Detection |
 | 57 | [Insert Interval](./067-insert-interval) | Medium | Intervals |
+| 189 | [Rotate Array](./068-rotate-array) | Medium | Arrays / Reversal |
