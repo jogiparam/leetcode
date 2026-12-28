@@ -85,3 +85,4 @@ npm test
 | 409 | [Longest Palindrome](./069-longest-palindrome) | Easy | Hash Map |
 | 110 | [Balanced Binary Tree](./070-balanced-binary-tree) | Easy | Trees / DFS |
 | 27 | [Remove Element](./071-remove-element) | Easy | Two Pointers |
+| 560 | [Subarray Sum Equals K](./072-subarray-sum-equals-k) | Medium | Prefix Sum / Hash Map |
