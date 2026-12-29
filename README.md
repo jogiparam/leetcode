@@ -90,3 +90,4 @@ npm test
 | 75 | [Sort Colors](./074-sort-colors) | Medium | Two Pointers / Dutch National Flag |
 | 215 | [Kth Largest Element in an Array](./075-kth-largest-element-in-an-array) | Medium | Quickselect |
 | 300 | [Longest Increasing Subsequence](./076-longest-increasing-subsequence) | Medium | Dynamic Programming / Binary Search |
+| 416 | [Partition Equal Subset Sum](./077-partition-equal-subset-sum) | Medium | Dynamic Programming / Knapsack |
