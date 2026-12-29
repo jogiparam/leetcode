@@ -87,3 +87,4 @@ npm test
 | 27 | [Remove Element](./071-remove-element) | Easy | Two Pointers |
 | 560 | [Subarray Sum Equals K](./072-subarray-sum-equals-k) | Medium | Prefix Sum / Hash Map |
 | 118 | [Pascal's Triangle](./073-pascals-triangle) | Easy | Dynamic Programming |
+| 75 | [Sort Colors](./074-sort-colors) | Medium | Two Pointers / Dutch National Flag |
