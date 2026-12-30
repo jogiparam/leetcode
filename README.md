@@ -93,3 +93,4 @@ npm test
 | 416 | [Partition Equal Subset Sum](./077-partition-equal-subset-sum) | Medium | Dynamic Programming / Knapsack |
 | 724 | [Find Pivot Index](./078-find-pivot-index) | Easy | Prefix Sum |
 | 205 | [Isomorphic Strings](./079-isomorphic-strings) | Easy | Hash Map |
+| 64 | [Minimum Path Sum](./080-minimum-path-sum) | Medium | Dynamic Programming |
