@@ -92,3 +92,4 @@ npm test
 | 300 | [Longest Increasing Subsequence](./076-longest-increasing-subsequence) | Medium | Dynamic Programming / Binary Search |
 | 416 | [Partition Equal Subset Sum](./077-partition-equal-subset-sum) | Medium | Dynamic Programming / Knapsack |
 | 724 | [Find Pivot Index](./078-find-pivot-index) | Easy | Prefix Sum |
+| 205 | [Isomorphic Strings](./079-isomorphic-strings) | Easy | Hash Map |
