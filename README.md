@@ -95,3 +95,4 @@ npm test
 | 205 | [Isomorphic Strings](./079-isomorphic-strings) | Easy | Hash Map |
 | 64 | [Minimum Path Sum](./080-minimum-path-sum) | Medium | Dynamic Programming |
 | 139 | [Word Break](./081-word-break) | Medium | Dynamic Programming |
+| 207 | [Course Schedule](./082-course-schedule) | Medium | Graph / Topological Sort |
